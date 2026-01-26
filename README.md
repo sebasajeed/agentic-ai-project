@@ -56,3 +56,6 @@ Disclaimer: The current configuration is optimized for best results; changing mo
 ## Notes
 - If you choose a database, outputs include a minimal schema + connection example.
 - The mock backend is disabled by default.
+
+## License
+PolyForm Noncommercial 1.0.0. Noncommercial use is allowed; commercial use requires a paid license.
