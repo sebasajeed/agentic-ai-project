@@ -26,6 +26,8 @@ ollama pull deepseek-coder
 
 ## Install
 ```bash
+git clone https://github.com/sebasajeed/Blueprint-AI
+cd Blueprint-AI
 pip install -r requirements.txt
 ```
 
