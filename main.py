@@ -110,12 +110,22 @@ if __name__ == "__main__":
     def _select_option(label: str, options: list[str], allow_empty: bool = False) -> str:
         if options:
             print(f"\nSelect {label}:")
-            for i, opt in enumerate(options, start=1):
-                print(f"{i}) {opt}")
+            if label == "auth":
+                print("- none")
+                print("- auth key")
+            else:
+                for i, opt in enumerate(options, start=1):
+                    print(f"{i}) {opt}")
         while True:
-            raw = input(f"{label} number{' (press Enter for none)' if allow_empty else ''}: ").strip()
+            prompt = f"{label} number"
+            if label == "auth":
+                prompt = "auth key"
+            prompt += " (press Enter for none): "
+            raw = input(prompt).strip()
             if allow_empty and not raw:
                 return "None"
+            if label == "auth":
+                return raw
             if raw.isdigit():
                 idx = int(raw) - 1
                 if 0 <= idx < len(options):
