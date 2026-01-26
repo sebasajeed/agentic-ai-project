@@ -10,6 +10,19 @@ Spec-driven, multi-agent CLI tool that proposes full-stack options, lets you sel
 ## Requirements
 - Python 3.11+
 - Ollama running locally (default backend)
+- Ollama models:
+  - `qwen2.5` (planner/synthesizer)
+  - `deepseek-coder` (workers)
+
+## Ollama Setup
+After installing Ollama on your machine, and adding it to PATH, download it from:
+```
+https://ollama.com/download
+```
+```bash
+ollama pull qwen2.5
+ollama pull deepseek-coder
+```
 
 ## Install
 ```bash
@@ -36,6 +49,7 @@ http://127.0.0.1:8000/
 
 ## Config
 Edit `config.py` to change model defaults and limits.
+Disclaimer: The current configuration is optimized for best results; changing models or parameters may reduce output quality.
 
 ## Notes
 - If you choose a database, outputs include a minimal schema + connection example.
