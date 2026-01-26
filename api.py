@@ -26,7 +26,7 @@ async def index():
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agentic LRM Console</title>
+    <title>Blueprint AI</title>
     <style>
       @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Spectral:wght@500;700&display=swap");
 
@@ -157,7 +157,7 @@ async def index():
     <div class="wrap">
       <header>
         <div>
-          <h1>Agentic LRM Console</h1>
+          <h1>Blueprint AI</h1>
           <div class="tag">Orchestrated planner → workers → synthesizer</div>
         </div>
         <div class="pulse"><span class="dot"></span>Local Ollama</div>
