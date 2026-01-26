@@ -15,10 +15,10 @@ Spec-driven, multi-agent CLI tool that proposes full-stack options, lets you sel
   - `deepseek-coder` (workers)
 
 ## Ollama Setup
-After installing Ollama on your machine, and adding it to PATH, download it from:
-```
+Download Ollama from:
 https://ollama.com/download
-```
+
+After installing Ollama on your machine and adding it to PATH, run:
 ```bash
 ollama pull qwen2.5
 ollama pull deepseek-coder
