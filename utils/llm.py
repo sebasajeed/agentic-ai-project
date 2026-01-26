@@ -56,7 +56,7 @@ USER:
                     "num_predict": MAX_TOKENS,
                 },
             },
-            timeout=120,
+            timeout=1800,
         )
 
         response.raise_for_status()
